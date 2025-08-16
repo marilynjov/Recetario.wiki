@@ -2,6 +2,7 @@
 <img width="630" height="500" alt="Recetario UML drawio (1)" src="https://github.com/user-attachments/assets/5d346ec0-5688-4163-a76b-82a3d3957655" />
 
 
+
 ### Glosario
 Término | Definición
 -- | --
