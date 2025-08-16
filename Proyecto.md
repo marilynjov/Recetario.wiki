@@ -16,11 +16,3 @@ Para calcular el tiempo de preparación se hace un estimado basado en la cantida
 <img width="510" height="220" alt="image" src="https://github.com/user-attachments/assets/42ded18e-a441-4d12-9733-aecdaf4546d8" />
 
 Para calcular la cantidad y el costo de los ingredientes, para cada ingrediente se calcula proporcionalmente la cantidad de acuerdo a las cantidades de la receta base y se aproximan al entero mayor más cercano. El costo se calcula con este valor por el precio por unidad del ingrediente.
-
-
-## Construcción del modelo conceptual y glosario
-
-### UML
-
-
-### Glosario
