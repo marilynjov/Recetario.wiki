@@ -1,5 +1,5 @@
 ### UML
-<img width="811" height="601" alt="Recetario UML drawio" src="https://github.com/user-attachments/assets/e1dc7329-6801-4de9-8282-ba4971e03255" />
+<img width="861" height="631" alt="Recetario UML drawio (1)" src="https://github.com/user-attachments/assets/5d346ec0-5688-4163-a76b-82a3d3957655" />
 
 ### Glosario
 Término | Definición
