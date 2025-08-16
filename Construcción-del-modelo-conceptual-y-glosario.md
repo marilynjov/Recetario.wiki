@@ -1,6 +1,3 @@
-
-## Construcción del modelo conceptual y glosario
-
 ### UML
 
 
@@ -11,7 +8,7 @@ Administrador | Usuario responsable de gestionar la aplicación. Puede agregar, 
 Receta | Conjunto de instrucciones y datos asociados a un plato (nombre, tiempo de preparación, número de personas, calorías por porción e instrucciones).
 Ingrediente | Elemento básico usado para preparar una receta. Tiene nombre, unidad de medida, valor por unidad y proveedor.
 IngredienteReceta | Asociación entre un ingrediente y una receta, donde se define la cantidad necesaria de un ingrediente para esa receta.
-Preparación | Proceso de planificar la elaboración de una receta para un número específico de personas. Calcula el tiempo estimado, la cantidad de ingredientes y el costo total.
+Preparación | Proceso de planificar la elaboración de una receta para un número específico de personas (PP). Utiliza los datos de la receta base (PB y TR) para calcular TP, cantidad de ingredientes y costo total.
 PB (Personas Base) | Número de personas definido en la receta original. Sirve como referencia para cálculos de escalabilidad de la receta.
 PP (Personas Preparación) | Número de personas para las cuales se desea preparar la receta.
 TR (Tiempo Receta) | Tiempo de preparación de la receta base, definido en minutos.
